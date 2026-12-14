@@ -1,13 +1,13 @@
 {
   "app": "com.colorworlds.game",
   "channel": "production",
-  "bundleId": "20261123162941-ac47618",
+  "bundleId": "20261214200241-2c79fc5",
   "nativeVersion": "1.0.0",
   "minNativeVersion": "1.0.0",
   "artifactType": "zip",
-  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261123162941-ac47618.zip",
-  "sha256": "9be4996285a585e7cb1ff087a9447af742534fc2f5f1a24fa6f9f3f03b1c8617",
-  "signature": "XrReXt0GTQE7wBT8b85h9VhRWbohud8U0PBxibGs+WsiamfMFoKZAfHJXZO5RPOaC+BM5w4xYnW3FSsjOnMckNTHwWIwaMZ5eRjJxPwD91GzNeaoaA+SFOd7ff6hgVbwpSclcT55ZGjUgHolH0JVkWOHvXpRtqQ5ggtLdI2luKGqWPSjSwxVZL5KYgQBn0ZQtWNuIZZ8bTVa/lJmXQsZgBbru1gLuso2/mtMe/sUwBsbrJdB6epF3hubRp/x9FjA7oBxYAamS3wNCPu38kue/+XslOsHtiaot9kvtPDkm8yD74Ra7pIx8ikDwLYrJYbCrBT9Pp99BeTJbTzjZgCDdvuQ9FZ3+by9utwI05Ci7dsAqwWWmXSS9NjfIweTbOkzSE+nsr+2lrr3Y8jIVHX1PK+W95Sh6I3jhPo8JjKcpp0S5uns29UQUmGZPQkZi5AEg8k3M/c2HryBECfhLgePGgyX6BVxBVXKB70vStdEl297vmxniEuSZ2ixX9xgTmrr",
-  "publishedAt": "2026-11-23T16:29:41Z",
+  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261214200241-2c79fc5.zip",
+  "sha256": "4e94fe439d8b9a09eb8d3b89319fce01b53479793147713b9cf06e8d49b5b85e",
+  "signature": "uOvIucXHPnbwCosYe95HVOrNVAmMdD+lZpuTgPaSf0B1bOJZpQqRw5Cpp51VB6ds3Yh9fpEkq0uGefsjmrhkwWk1xjPi/7rw5BpYGFl/rEHJ010u5+AM9e+B0+HHNBnYijPIuSN37bf7/vSmxCHVf3xpw5eWX2c3gvy2mRRLKZ3Rn9cFLejQlmDcZLC3VCrviPxMedV8Wp3NJoroSu4Lsyhxu9HuRbhB0yYSkuDWH+Dp1asVIsr4BXMssTdQEyII9I710sytpCFPZ6hqWDMPul2sIxN2A/cvqT8f8sOJ24dr0MtTQx2ZqfTVCM1QQ9uJeUom4yEHAGSp807IreCw9o8HYXmmqtR3DJTW2w/5VBwFEw1PbcWs+y0H6QSgnEmhRpWML0Gj0q9M+RmnOxD6zXzbDvkXoZgx4ajDT+s2jHs0lV7m7iOkE18GtM95Bn3nwZ46tMnLiKb8FZYCQW2a/ljW81Yu1umSajg5e1d98cMg8yHxDnLpf0kMe3AG597l",
+  "publishedAt": "2026-12-14T20:02:41Z",
   "releaseNotes": "Bug fixes and improvements"
 }
