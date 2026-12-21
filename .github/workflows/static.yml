@@ -6,6 +6,7 @@ on:
     paths:
       - "index.html"
       - "privacy-policy/**"
+      - "terms-of-service/**"
       - "google*.html"
       - ".github/workflows/static.yml"
   workflow_dispatch:
@@ -38,6 +39,7 @@ jobs:
           mkdir -p public-site
           cp index.html public-site/index.html
           cp -R privacy-policy public-site/privacy-policy
+          cp -R terms-of-service public-site/terms-of-service
           cp google*.html public-site/
       - name: Upload website to Pages
         uses: actions/upload-pages-artifact@v3
