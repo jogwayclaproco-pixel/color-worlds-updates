@@ -1,10 +1,12 @@
-name: Deploy Color Worlds Privacy Policy
+name: Deploy Color Worlds Website
 
 on:
   push:
     branches: ["main"]
     paths:
+      - "index.html"
       - "privacy-policy/**"
+      - "google*.html"
       - ".github/workflows/static.yml"
   workflow_dispatch:
 
@@ -31,10 +33,16 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload privacy policy only
+      - name: Prepare website files
+        run: |
+          mkdir -p public-site
+          cp index.html public-site/index.html
+          cp -R privacy-policy public-site/privacy-policy
+          cp google*.html public-site/
+      - name: Upload website to Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "privacy-policy"
-      - name: Deploy to GitHub Pages
+          path: "public-site"
+      - name: Deploy website to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
