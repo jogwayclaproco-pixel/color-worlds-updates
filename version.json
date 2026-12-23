@@ -1,13 +1,13 @@
 {
   "app": "com.colorworlds.game",
   "channel": "production",
-  "bundleId": "20261223230934-47b8bce",
+  "bundleId": "20261223232349-0829fcf",
   "nativeVersion": "1.0.0",
   "minNativeVersion": "1.0.0",
   "artifactType": "zip",
-  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261223230934-47b8bce.zip",
-  "sha256": "e41bffbca7b3adfe22972bbfcb3c35b1519c82eef33e7493a49d73e9d24683d8",
-  "signature": "eKurUyUxPWaGl1JCxm7P+Iqv1Gubz4V9N5v3RhEUhaGeMm2TvjEjavkOBBm/6qJVheUtUs9KqhAXfscxHBzNQZL6KTx1YZ5OM2HzNrO7ZmQ9BXpXC76dgRVhD+xfeUW/iaL1lpC9q/ecD8h58a/i94FnIL1mPW/6aajuPNu+vzKMhq9AufV8QKC5eWRHGecD5dU/TDkAFaoUk8d2yHb3YyZOhTwIKMCgg2aL84MrjA5DMsgJ2CrVCQg2hnBPiZMpM6o+Icmm2XEOnNptAnxYS4/hrgOKe/sk4yksnNK/WZAlbXm7T2ESAaNwkXnsCSxMJ0YFxdm1HKeB2dGlwN5yPcYcOOUVf1q4iyp5McW1ubef5jmLY61SPD/9njWtmdBWxBJS6dEaSc7apJD3cgfZYDVpsF0mnsKLEIVIAZ7fOT/4fablcQqipsEgjnMHLJj11qFnoJgvyFAAj6EAG9Pu0POlk0QfqRRfNgod+YJZV5s3j2bwiAWNVfEePRiEHnpW",
-  "publishedAt": "2026-12-23T23:09:34Z",
-  "releaseNotes": "Chromy icon update and home screen cleanup."
+  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261223232349-0829fcf.zip",
+  "sha256": "58531c31f9beef536640bd635fab17a12f49c347120ac1cceb04f61196df714f",
+  "signature": "PXuhBOQhgx2x5RN19DpDdrYMtHfrBFQFf5m+/wEa/mtIT7b1BjfrlOdRfCKFpXFHpHBCuTZFnPB8dP8G0hcrRS8/TGNyCDxPtCN5YHwQUb9NwRUwKt6QXxgF4fsvJ5wKZmLEwpgVijyhZa8BF/Bt+yJ3+67Mhf5G8ocdzCgS+lMcXzFD1Iylup9MWj3vCStQF57HrjPaGRwqLmxwwkptFAY7GdjkXe/tZ3cfzAgd2JySDtqGt3sQBcfbzYabMrLp2549muu8BsQVRCNbFUFo5j8invPDOs9KZ2Hru9ZqNCTuSaSO1p/Bq9RrKSoj+DmfdAwC8gs3QuIyIzdXqQwbU+6BlFjpLf9n8LHGPB0QHxHQXEW8PeMZIUKYOPfJ/F+JXwHAaP0xzyRg2QU6hnIUQZQWn/NvDv8BtyGX4bq9sz19V7M6jVBvxKXsSHRk5/6SAKDa3ZfaHjdF3ltMrWE1kWR8eaJ4muiBUwWizHUhno02t8Hw+ccksZQwQC9i3Jwr",
+  "publishedAt": "2026-12-23T23:23:50Z",
+  "releaseNotes": "Chromy icon only – removed external frame and duplicate text"
 }
