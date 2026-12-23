@@ -1,13 +1,13 @@
 {
   "app": "com.colorworlds.game",
   "channel": "production",
-  "bundleId": "20261223232349-0829fcf",
+  "bundleId": "20261223234022-1842cbb",
   "nativeVersion": "1.0.0",
   "minNativeVersion": "1.0.0",
   "artifactType": "zip",
-  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261223232349-0829fcf.zip",
-  "sha256": "58531c31f9beef536640bd635fab17a12f49c347120ac1cceb04f61196df714f",
-  "signature": "PXuhBOQhgx2x5RN19DpDdrYMtHfrBFQFf5m+/wEa/mtIT7b1BjfrlOdRfCKFpXFHpHBCuTZFnPB8dP8G0hcrRS8/TGNyCDxPtCN5YHwQUb9NwRUwKt6QXxgF4fsvJ5wKZmLEwpgVijyhZa8BF/Bt+yJ3+67Mhf5G8ocdzCgS+lMcXzFD1Iylup9MWj3vCStQF57HrjPaGRwqLmxwwkptFAY7GdjkXe/tZ3cfzAgd2JySDtqGt3sQBcfbzYabMrLp2549muu8BsQVRCNbFUFo5j8invPDOs9KZ2Hru9ZqNCTuSaSO1p/Bq9RrKSoj+DmfdAwC8gs3QuIyIzdXqQwbU+6BlFjpLf9n8LHGPB0QHxHQXEW8PeMZIUKYOPfJ/F+JXwHAaP0xzyRg2QU6hnIUQZQWn/NvDv8BtyGX4bq9sz19V7M6jVBvxKXsSHRk5/6SAKDa3ZfaHjdF3ltMrWE1kWR8eaJ4muiBUwWizHUhno02t8Hw+ccksZQwQC9i3Jwr",
-  "publishedAt": "2026-12-23T23:23:50Z",
-  "releaseNotes": "Chromy icon only – removed external frame and duplicate text"
+  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261223234022-1842cbb.zip",
+  "sha256": "70f6ad0b19dac30f3ae43b15fef53a9f1db837aa475a5a1c2e3a78c5c76bb66f",
+  "signature": "1kVW6vTDDKFkpMw5LXd299DnQw26dVS6Bn//+xjPOJxzYDbHg50uzST2GHGsCKt7biidR6o0FUZT+vPQBehfXqVCyjK3IIXM1dF+mu52LvAwJq0mAxDlRO9ufeCuHFylsHw/5tJWchAeDSEDqJ5k+5TJd6ZXkx8/eNj/jk/C0CO+Bbs8OG2EFRnoXaYV8Tjxpy+Nn52airE9mTXeA/OF1xGDBW3GV6Yt0ZNqFh5ckt8LSjWnQMzS1RM/L6Kg2iRrj3LMZ0eTQLCseD8A8yEPHlr0kKP1lH7TUuk5+oWwOOQySuhoUJLThIpiGB7nzVPw7utI46eUlj885XGsxYgj9yUDGx2qeyKRLxN8ip36OoCMZY0tXn4HiCaMh666q3mREF5Tfq90EXd2q+N3JFSfxIEmn8kJ4GmjoaFAm9NmlCMHOuDemxdNAHfLpzjwXRFbRz+O9vzrHrMU8my5rKO/WLjE0eXKxeEUS5PZg6wFyLMfwLfNMgqrgLCT9JEtEabN",
+  "publishedAt": "2026-12-23T23:40:23Z",
+  "releaseNotes": "Updated shortcut cards design."
 }
