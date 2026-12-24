@@ -1,13 +1,13 @@
 {
   "app": "com.colorworlds.game",
   "channel": "production",
-  "bundleId": "20261224002705-33173e4",
+  "bundleId": "20261224005929-2bf8daf",
   "nativeVersion": "1.0.0",
   "minNativeVersion": "1.0.0",
   "artifactType": "zip",
-  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261224002705-33173e4.zip",
-  "sha256": "2289852c872605c22a3e8d36f84ed91c49087437e57232c2de4c9eb81bd324ae",
-  "signature": "BIftwO7Qn11wKuTKpraksQ6IjEUCyMOfnvncO0W0llHUVdS9yTYMx+kU8ZNz1032ytTC74PE2AQg9dPIEzCFTvw76ObmrdgHXLyGMKebq5/YZi/rwFaVv2OnT9Ru6PbQDwE6pV1uc0dFwQzJygb5aNWBLrhMq/ZcsOebTong3M6yk4sBSZMa36PbqbGB29ulY5ia/e0oCvAr7sO2GXAwoB/tx/x7oaWUfDVKAjWynURGkHOF5hvXBOsNJo4209uWmb1c0PN0LOFBrSpyN45rWtVnxr405LPqnwbRMrILK/6Qcbhfnv5jvdq6Y+CshW4q+BPKPZaC2zyssHuj/46lg+fk4nswxHLEqldm45OcCN2jSNlazgYJBSCc7+/9pItL1vTqxdTn9EoH3DLAkkSu07vq6MZ9/tAGGtjA9nY8qTHIgdmsP9JoDmm+3xypom8E/5vav58KKaVZpqeE2P5De0Tzfqjghv9y00kiUYdIznm+H7+beRH6fwNYNOvp+qX/",
-  "publishedAt": "2026-12-24T00:27:05Z",
-  "releaseNotes": "Chromy Tap & Fly – AdMob integration and language cleanup."
+  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261224005929-2bf8daf.zip",
+  "sha256": "21bff72c612ccc95be0a546bb9be72f055dc15803533b7d1659da878026eeb41",
+  "signature": "pQI2NzmHwVKutSzg69fTiA6BIi75JJG4qnwXHzqgAGfeZEu8VAOVNnBpoIRoy8Wa6Wv8x8lzvN0kF2JEiFR3mw0k/OOqQXjxXw6TMiZggPO4Y9qCsSQWjTPzLLk5gsli17lFjOArntOWbb0JNUwwFXCeZV7+aUzNEhCiR2sGUlCdEoiSOHXrxo0Z/eqGYAVohoUCSrEp70+wLRTbAcZG82zjXVzMfntqZ6lFmX0rr4FWHwBFpHPfFRLmNNn4OTLhIAh6+NM5WiYGo8+oyrLVYN09IM6VoO0I8JDNgqJoYBkkKko4F01+krGx2Aqz3191tCno4hKqoCHHmw8eXY8ywxfn81svYFfhC9qZWoaJvCxZL401UCaiCN/cKcTuibPTfV86bombdH3vsm/lnycqaWpua2PzIvhYCL9AjJVMEI8bUNI7i2FeW7iT6PVXPtBJhuTXPEEx+g/nCe/hKpJQg957T+FJc/ejsZkDJvjkQWnaWMM/g7sOe20ilJZL0RQd",
+  "publishedAt": "2026-12-24T00:59:29Z",
+  "releaseNotes": "Bug fixes and improvements"
 }
