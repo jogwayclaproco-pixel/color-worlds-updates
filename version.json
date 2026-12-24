@@ -1,13 +1,13 @@
 {
   "app": "com.colorworlds.game",
   "channel": "production",
-  "bundleId": "20261224000317-633ea31",
+  "bundleId": "20261224002705-33173e4",
   "nativeVersion": "1.0.0",
   "minNativeVersion": "1.0.0",
   "artifactType": "zip",
-  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261224000317-633ea31.zip",
-  "sha256": "bc9c4746e6b41f78af6fd93d653ee75e9be88b552bbb85274479a8c6c5a4a2fd",
-  "signature": "TXr5+mlaLOakbw95slKAyTHm4C8DuDPT7sVw9+6JPhvpjHdhpVIITO3AXoCDyf+UslmhVWSgG6R2Anh5a8HR2H1St0ZXsahrOMYkawNgQ+GjPc2YfNDfdehzqlIJeMGBxfU3gKlczDXlznQNfvw1bfDAyI4U04Wu5aRUhNGHy65pWPjyBGKZBPvBCR/gSoSgg5+k1Re5eHcFudJu3zMP/49qNsQuv8Hs8GmzsYHoMibpNuq6XwMHtDnd5v4EG9aDUldzZ2nwhGskEmrS57OPUVO39aMYaqUG2Uzd6K+jKucmioC06IunDJN4s8Tjjod6A34hHZZO8lhg+K9qmGcg4D+Yln3LlXLnxTJl8IzdsQI7SoDIV/L4cYtkE3iKoafWTYq8CajGfktemDgodqvT0azqxyBfr/MxLX8q681BGym5HB8NlK/pIt5e5tD02B8gfmHKaWviJNBmSuQWPAGTcURI9KAY+K3GEync2yDumvj9JYuU/ytWy01LH2hBjBwz",
-  "publishedAt": "2026-12-24T00:03:17Z",
-  "releaseNotes": " Removed duplicate language selector from Chromy Tap & Fly."
+  "bundleUrl": "https://raw.githubusercontent.com/jogwayclaproco-pixel/color-worlds-updates/main/bundles/20261224002705-33173e4.zip",
+  "sha256": "2289852c872605c22a3e8d36f84ed91c49087437e57232c2de4c9eb81bd324ae",
+  "signature": "BIftwO7Qn11wKuTKpraksQ6IjEUCyMOfnvncO0W0llHUVdS9yTYMx+kU8ZNz1032ytTC74PE2AQg9dPIEzCFTvw76ObmrdgHXLyGMKebq5/YZi/rwFaVv2OnT9Ru6PbQDwE6pV1uc0dFwQzJygb5aNWBLrhMq/ZcsOebTong3M6yk4sBSZMa36PbqbGB29ulY5ia/e0oCvAr7sO2GXAwoB/tx/x7oaWUfDVKAjWynURGkHOF5hvXBOsNJo4209uWmb1c0PN0LOFBrSpyN45rWtVnxr405LPqnwbRMrILK/6Qcbhfnv5jvdq6Y+CshW4q+BPKPZaC2zyssHuj/46lg+fk4nswxHLEqldm45OcCN2jSNlazgYJBSCc7+/9pItL1vTqxdTn9EoH3DLAkkSu07vq6MZ9/tAGGtjA9nY8qTHIgdmsP9JoDmm+3xypom8E/5vav58KKaVZpqeE2P5De0Tzfqjghv9y00kiUYdIznm+H7+beRH6fwNYNOvp+qX/",
+  "publishedAt": "2026-12-24T00:27:05Z",
+  "releaseNotes": "Chromy Tap & Fly – AdMob integration and language cleanup."
 }
